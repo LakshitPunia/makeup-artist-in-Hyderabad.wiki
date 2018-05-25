@@ -1,0 +1,10 @@
+Makeup has been an integral part of a girl’s life for decades. It can magically turn your mood from grim to happy in just a few seconds. But there are a lot of girls who are not accustomed to the daily makeup routines and find it difficult to handle the makeup propagandas. Therefore, to help you guys here are a few makeup tips and advice that would help you to get that perfect low key makeup look without the requirement of a lot of tools and equipment. So just follow and enjoy!
+
+**The Basics Of Makeup** 
+Whenever you are starting your makeup procedure, make sure that you first clean your face with a cleanser or a toner to clear all the impurities on your skin. Then follow it with a light moisturiser to keep your face hydrated. Make sure you use a light one otherwise the greasy layer on the skin might not go well with the base makeup. Then apply a light foundation or a tinted moisturiser according to your skin tone.  For better coverage, use a makeup sponge in a specific blending technique.
+
+**The Game Of The Eyes** 
+According to the best [make artists in Hyderabad](https://shapesstylelounge.com/)makeup artists in Hyderabad, the eyes are the most sensitive part of your makeup routine. You should use a good concealer under to eyes to hide the dark circles and blend it properly. Follow it up with a translucent powder with the help of a powder brush. Once you are done with it, you can start applying a neutral shade of eyeshadow on your eyelid, followed by a smooth stroke of eyeliner. You can also experiment your look with a green, blue or brown eyeliner to get that oh-so-bold look.
+
+**The Lips Swag** 
+All the makeup artists in Hyderabad follow their eyeliner routine with a dash of mascara to complete the look. You can neutralize the effect with a pop lip colour or go the simple way with a light brown or nude lip shade. This way you can follow a simple yet elegant makeup routine for quick and instant results.
